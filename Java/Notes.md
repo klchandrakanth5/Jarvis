@@ -1201,3 +1201,146 @@ true
 - **void**: the method returns nothing.
 - **main**: the name Java looks for to start your program.
 - **String[]**: an array of text values passed in from the command line.
+
+# **Control Flow Statements in Java**
+
+Control flow statements are used to control the execution flow of a Java program based on certain conditions.
+
+## **1. if Statement**
+
+The `if` statement executes a block of code only when the given condition is `true`.
+
+**Syntax:**
+
+```
+if (condition) {
+    // Statements to execute if condition is true
+}
+```
+
+## **2. if-else Statement**
+
+The `if-else` statement executes one block when the condition is `true` and another block when the condition is `false`.
+
+**Syntax:**
+
+```
+if (condition) {
+    // Executes if condition is true
+} else {
+    // Executes if condition is false
+}
+```
+
+## **3. if-else-if Ladder**
+
+The `if-else-if` ladder is used to check multiple conditions. It executes the first block whose condition is `true`. If none are true, the `else` block executes.
+
+**Syntax:**
+
+```
+if (condition1) {
+    // Statements
+} 
+else if (condition2) {
+    // Statements
+} 
+else if (condition3) {
+    // Statements
+} 
+else {
+    // Statements if all conditions are false
+}
+```
+
+## **4. Nested if Statement**
+
+A nested `if` statement means placing one `if` statement inside another `if` statement.
+
+**Syntax:**
+
+```
+if (condition1) {
+
+    if (condition2) {
+        // Statements
+    }
+}
+```
+
+## **5. switch Statement**
+
+The `switch` statement is used to execute one block of code from multiple alternatives based on the value of an expression.
+
+**Syntax (Traditional switch):**
+
+```
+switch (expression) {
+
+    case value1:
+        // Statements
+        break;
+
+    case value2:
+        // Statements
+        break;
+
+    case value3:
+        // Statements
+        break;
+
+    default:
+        // Statements if no case matches
+}
+```
+
+**Important keywords:**
+
+| Keyword   | Purpose                           |
+| --------- | --------------------------------- |
+| `switch`  | Evaluates the expression          |
+| `case`    | Defines a possible matching value |
+| `break`   | Exits the switch block            |
+| `default` | Executes when no case matches     |
+
+## **6. Enhanced switch Expression (Modern Java)**
+
+Modern Java also supports switch expressions using the arrow (`->`) syntax.
+
+**Syntax:**
+
+```
+switch (expression) {
+
+    case value1 -> {
+        // Statements
+    }
+
+    case value2 -> {
+        // Statements
+    }
+
+    case value3 -> {
+        // Statements
+    }
+
+    default -> {
+        // Statements
+    }
+}
+```
+
+**Note:** Arrow-style switch expressions became a permanent Java feature in Java 14.
+
+## **Quick Revision**
+
+| No. | Statement         | Purpose                                     |
+| --- | ----------------- | ------------------------------------------- |
+| 1   | `if`              | Checks one condition                        |
+| 2   | `if-else`         | Chooses between two blocks                  |
+| 3   | `if-else-if`      | Checks multiple conditions                  |
+| 4   | Nested `if`       | Checks a condition inside another condition |
+| 5   | `switch`          | Selects a block based on matching values    |
+| 6   | Enhanced `switch` | Uses modern arrow-style cases               |
+
+**Remember:** `if`, `if-else`, `if-else-if`, nested `if`, and `switch` are the main conditional decision-making constructs in Java.
