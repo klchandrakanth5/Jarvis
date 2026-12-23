@@ -99,3 +99,178 @@ Now the changes from `login` are combined into `main`.
 > **Merging = Combine changes from separate paths.**
 
 Branching separates the work; merging brings the work together.
+
+How to do that ? 
+Got it! You want to understand **branch merging practically**, starting from creating branches, writing different programs, committing them and finally merging both branches.
+
+Let's do one complete practical example.
+
+# **Practical Git Branch Merging**
+
+**Scenario:** We will create two branches and write two different Java programs.
+
+**Starting point**
+
+main
+
+Original branch
+
+first
+
+**Program 1:** Addition.java
+
+second
+
+**Program 2:** Subtraction.java
+
+**Final result:** Both programs available in `main`.
+
+## **Step 1. Create your first branch**
+
+Initially, you are in the `main` branch.
+
+```
+git branch first
+```
+
+Switch to it:
+
+```
+git checkout first
+```
+
+## **Step 2. Write your first program**
+
+Create a Java file named `Addition.java`.
+
+```
+public class Addition {
+    public static void main(String[] args) {
+        int a = 10;
+        int b = 20;
+
+        System.out.println(a + b);
+    }
+}
+```
+
+Save the file.
+
+## **Step 3. Add and commit your first program**
+
+```
+git add .
+git commit -m "Added addition program"
+```
+
+Push your first branch:
+
+```
+git push -u origin first
+```
+
+Your first branch now contains `Addition.java`.
+
+## **Step 4. Create your second branch**
+
+Switch back to `main`:
+
+```
+git checkout main
+```
+
+Create another branch:
+
+```
+git branch second
+```
+
+Switch to the second branch:
+
+```
+git checkout second
+```
+
+## **Step 5. Write your second program**
+
+Create another Java file named `Subtraction.java`.
+
+```
+public class Subtraction {
+    public static void main(String[] args) {
+        int a = 30;
+        int b = 10;
+
+        System.out.println(a - b);
+    }
+}
+```
+
+Save the file.
+
+## **Step 6. Add and commit your second program**
+
+```
+git add .
+git commit -m "Added subtraction program"
+```
+
+Push your second branch:
+
+```
+git push -u origin second
+```
+
+Now you have two separate branches containing different programs.
+
+## **Step 7. Merge both branches into main**
+
+First, switch to the destination branch:
+
+```
+git checkout main
+```
+
+Merge the first branch:
+
+```
+git merge first
+```
+
+Now merge the second branch:
+
+```
+git merge second
+```
+
+## **Step 8. Push the merged changes to GitHub**
+
+```
+git push origin main
+```
+
+## **Step 9. Verify the final result**
+
+```
+git branch
+git log --oneline --graph --all
+git status
+```
+
+Your `main` branch should now contain both programs:
+
+**Java**
+
+Addition.java
+
+Subtraction.java
+
+Both programs merged into main
+
+**The main concept to remember:**
+
+- `first` → Created Addition program.
+- `second` → Created Subtraction program.
+- `main` → Received both programs through merging.
+
+This is a practical example of merging two branches in Git.
